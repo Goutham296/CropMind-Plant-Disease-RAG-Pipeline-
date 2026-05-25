@@ -27,7 +27,7 @@ python main.py ingest
 ```bash
 python main.py
 ```
-The Flask server will start by default on `http://localhost:5002`.
+The Flask server will start by default on `http://localhost:5000`.
 
 ### 4. Test a Specific Leaf Image
 To test a specific leaf image locally (without starting the server), run:
