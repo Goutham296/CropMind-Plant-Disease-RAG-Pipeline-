@@ -1,0 +1,21 @@
+# Python and Environments
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Datasets & Machine Learning Models
+PlantVillage/
+model/
+*.h5
+*.weights.h5
+
+# Logs and Observability
+plant_assistant.log
+observability.jsonl
+
+# OS and IDE configurations
+.DS_Store
+.vscode/
+.idea/

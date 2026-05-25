@@ -1,0 +1,14 @@
+Flask
+numpy
+opencv-python
+tensorflow
+scikit-learn
+requests
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langchain-core
+langchain-ollama
+langgraph
+psycopg2-binary
+pgvector
